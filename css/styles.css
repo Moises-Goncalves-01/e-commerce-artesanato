@@ -1,0 +1,43 @@
+/* Adiciona um espaçamento no topo do corpo para a navbar fixa não cobrir o conteúdo */
+body {
+  padding-top: 70px; 
+}
+
+/* Estilo para as imagens do carrossel */
+.carousel-item {
+  height: 60vh; /* Altura do carrossel */
+  min-height: 300px;
+  background: no-repeat center center scroll;
+  background-size: cover;
+}
+.carousel-img {
+  height: 100%;
+  object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+}
+.text-shadow {
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+
+/* Padronização de Cores (Bootstrap overrides) */
+:root {
+  --bs-primary: #2E7D32; /* Um tom de verde escuro para botões e links */
+  --bs-primary-rgb: 46, 125, 50;
+  --bs-success: #4CAF50; /* Um tom de verde para preços e sucesso */
+}
+
+/* Atualiza a cor do botão primário */
+.btn-primary {
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: #1B5E20;
+  --bs-btn-hover-border-color: #1B5E20;
+}
+
+/* Estilo para os títulos das seções */
+.section-title {
+  color: var(--bs-primary);
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
